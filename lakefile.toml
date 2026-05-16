@@ -1,0 +1,11 @@
+name = "LeanSandbox"
+version = "0.1.0"
+defaultTargets = ["Lib"]
+
+[[lean_lib]]
+name = "Lib"
+globs = ["Lib.*"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
